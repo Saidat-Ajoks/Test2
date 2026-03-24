@@ -52,7 +52,6 @@ let currentScore = "30"
 
 console.log (currentScore)
 
-const Age = 40
 const myAge ="forty years old in 2 days time"
 
 console.log (typeof(Age))
@@ -72,7 +71,7 @@ console.log ("my favourite language is " + myfavlanguage)
 const Age = 20
 const name = Imran
 
-const sentences
+const sentences = ""
 
 
 
